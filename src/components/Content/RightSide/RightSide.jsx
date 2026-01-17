@@ -37,19 +37,19 @@ const RightSide = () => {
           <div>
             <img src={img} alt="img" />
             <h1 className="text-center text-black font-medium mt-1">
-              Dorimone
+              HURRRAH
             </h1>
           </div>
           <div>
             <img src={img} alt="img" />
             <h1 className="text-center text-black font-medium mt-1">
-              Dorimone
+              HURRRAH
             </h1>
           </div>
           <div>
             <img src={img} alt="img" />
             <h1 className="text-center text-black font-medium mt-1">
-              Dorimone
+              HURRRAH
             </h1>
           </div>
         </div>

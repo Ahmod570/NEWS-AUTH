@@ -18,7 +18,7 @@ const MidSide = () => {
         {news.map((n) => (
           <>
             <div className="border-gray-300 p-2 border space-y-4">
-              <div className="flex justify-between px-1 bg-gray-200 p-3 rounded-md">
+              <div className="flex justify-between px-1 bg-gray-900 p-3 rounded-md">
                 <div className="flex items-center gap-1">
                   <img
                     src={n.author.img}

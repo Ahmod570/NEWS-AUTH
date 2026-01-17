@@ -1,4 +1,4 @@
-import { useContext } from "react";
+ import { useContext } from "react";
 import { Link, NavLink } from "react-router";
 import { AuthContext } from "../../../Provider/AuthProvider";
 
@@ -7,7 +7,7 @@ export const Nav = () => {
   console.log(user?.displayName);
   return (
     <>
-      <div className="navbar bg-base-100 shadow-sm flex justify-between">
+      <div className="navbar mb-20 bg-base-100 shadow-sm flex justify-between">
         <div>
           <a className="btn btn-ghost lg:text-xl text-sm font-pacifico">
             News Auth

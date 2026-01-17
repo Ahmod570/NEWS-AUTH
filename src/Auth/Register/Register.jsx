@@ -33,7 +33,7 @@ const Register = () => {
 
   return (
     <div className="flex items-center justify-center bg-gray-100">
-      <div className="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+      <div className="bg-black text-white  px-16 rounded-lg shadow-md w-full max-w-md">
         <h2 className="text-2xl font-bold text-center mb-6">Create Account</h2>
 
         <form
@@ -93,7 +93,7 @@ const Register = () => {
           </button>
         </form>
         <div className="my-2">
-          Do you have account?{" "}
+          Do you have any account?{" "}
           <Link className="underline text-blue-700" to="/login">
             Login
           </Link>

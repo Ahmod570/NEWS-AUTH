@@ -5,12 +5,13 @@ import { initializeApp } from "firebase/app";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCemfAEudDls_gbrd1km7y3qLBgxhZGBN4",
-  authDomain: "pw-510-a76cc.firebaseapp.com",
-  projectId: "pw-510-a76cc",
-  storageBucket: "pw-510-a76cc.firebasestorage.app",
-  messagingSenderId: "538870924050",
-  appId: "1:538870924050:web:c8f1502f23a3ecf507a9cb"
+  apiKey: "AIzaSyC4ltKgSh5C0N_XYXieznH7HIN7KjZrpks",
+  authDomain: "news-auth-3d287.firebaseapp.com",
+  projectId: "news-auth-3d287",
+  storageBucket: "news-auth-3d287.firebasestorage.app",
+  messagingSenderId: "435897047534",
+  appId: "1:435897047534:web:510cb59e62f6f4ba4756ff",
+  measurementId: "G-RGB59X2QKJ"
 };
 
 // Initialize Firebase
